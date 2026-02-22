@@ -13,9 +13,9 @@
 The system follows a modular, distributed architecture where each agent acts as a standalone microservice communicating via the A2A protocol.
 
 ### System Overview in Action
-![AI Hiring System Demo](static_files/HR%20hiring%20system%20with%20AI.gif)
+![AI Hiring System Demo](static_files/demo.gif)
 
-*The above demonstration showcases the full multi-agent orchestration: from autonomous job generation to stateful candidate screening and AI-led interviews.*
+*Wait for the GIF to load (Note: High-quality 80MB+ demonstration)*
 
 ### Core Components:
 1.  **Premium Streamlit Dashboard**: A high-end "Glassmorphism" interface for administrators and applicants.
