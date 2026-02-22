@@ -1,0 +1,41 @@
+# A2A Protocol SDK
+a2a-sdk[http-server]
+
+# LLM Frameworks
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+crewai>=0.80.0
+pyautogen>=0.4.0
+
+# OpenAI SDK
+openai>=1.50.0
+
+# Web Frameworks
+flask>=3.0.0
+flask-cors>=4.0.0
+streamlit>=1.40.0
+
+# Async HTTP
+httpx>=0.27.0
+uvicorn>=0.30.0
+starlette>=0.40.0
+
+# PDF/Resume Parsing
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+
+# Email
+secure-smtplib
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.8.0
+requests>=2.32.0
+
+# Async
+asyncio-compat
+anyio>=4.5.0
+
+# Scheduling
+python-dateutil>=2.9.0
